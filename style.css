@@ -1,0 +1,38 @@
+*:{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  width: 100%;
+  height: 100%;
+  display: flex; 
+  min-height: 100vh;
+  /* place-items: center; */
+  justify-content: center;
+  align-items: center;
+  background-color: rgb(136, 197, 136);
+  
+}
+
+.form {
+    background-color: rgb(230, 234, 237);
+    display: flex;
+    flex-direction: column;
+    padding: 25px;
+    gap: 5px;
+    /* width: 350px;  */
+    border-radius: 8px;
+
+}
+
+.btn {
+    color: white;
+    background-color: #28a745;
+    border-radius: 5px;
+    border: none;
+    padding: 5px;
+    cursor: pointer;
+}
